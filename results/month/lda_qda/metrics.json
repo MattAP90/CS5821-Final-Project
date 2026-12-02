@@ -1,0 +1,425 @@
+{
+  "train_games": 2034442,
+  "test_games": 100000,
+  "svr_folder": "/Users/matthewphillips/CS5821/CS5821-Final-Project/results/month/anonymous_svr/final_1000k",
+  "qda_reg_param": {
+    "5": 0.8,
+    "3": 0.8
+  },
+  "5_bands": {
+    "LDA": {
+      "accuracy": 0.28914,
+      "within_one_band": 0.75238,
+      "balanced_accuracy": 0.25324182024035424,
+      "always_most_common_band": 0.24131,
+      "macro_auc": 0.6720149288016584,
+      "per_band": [
+        {
+          "band": "1200-1399",
+          "n": 19258,
+          "recall": 0.0828,
+          "precision": 0.5264,
+          "predicted_share": 0.0303,
+          "auc": 0.739
+        },
+        {
+          "band": "1400-1599",
+          "n": 23146,
+          "recall": 0.3697,
+          "precision": 0.3087,
+          "predicted_share": 0.2772,
+          "auc": 0.6246
+        },
+        {
+          "band": "1600-1799",
+          "n": 24131,
+          "recall": 0.718,
+          "precision": 0.26,
+          "predicted_share": 0.6665,
+          "auc": 0.5599
+        },
+        {
+          "band": "1800-1999",
+          "n": 18865,
+          "recall": 0.0092,
+          "precision": 0.2641,
+          "predicted_share": 0.0066,
+          "auc": 0.6441
+        },
+        {
+          "band": "2000+",
+          "n": 14600,
+          "recall": 0.0866,
+          "precision": 0.6482,
+          "predicted_share": 0.0195,
+          "auc": 0.7924
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1594,
+          9421,
+          8210,
+          12,
+          21
+        ],
+        [
+          927,
+          8556,
+          13543,
+          47,
+          73
+        ],
+        [
+          370,
+          6134,
+          17327,
+          97,
+          203
+        ],
+        [
+          115,
+          2701,
+          15487,
+          173,
+          389
+        ],
+        [
+          22,
+          905,
+          12083,
+          326,
+          1264
+        ]
+      ],
+      "fit_sec": 9.5
+    },
+    "QDA": {
+      "accuracy": 0.31442,
+      "within_one_band": 0.70697,
+      "balanced_accuracy": 0.32460253181058935,
+      "always_most_common_band": 0.24131,
+      "macro_auc": 0.6538699563668484,
+      "per_band": [
+        {
+          "band": "1200-1399",
+          "n": 19258,
+          "recall": 0.5745,
+          "precision": 0.34,
+          "predicted_share": 0.3253,
+          "auc": 0.7232
+        },
+        {
+          "band": "1400-1599",
+          "n": 23146,
+          "recall": 0.1912,
+          "precision": 0.2773,
+          "predicted_share": 0.1596,
+          "auc": 0.5883
+        },
+        {
+          "band": "1600-1799",
+          "n": 24131,
+          "recall": 0.2251,
+          "precision": 0.2922,
+          "predicted_share": 0.1859,
+          "auc": 0.56
+        },
+        {
+          "band": "1800-1999",
+          "n": 18865,
+          "recall": 0.3027,
+          "precision": 0.2699,
+          "predicted_share": 0.2116,
+          "auc": 0.625
+        },
+        {
+          "band": "2000+",
+          "n": 14600,
+          "recall": 0.3296,
+          "precision": 0.4092,
+          "predicted_share": 0.1176,
+          "auc": 0.7729
+        }
+      ],
+      "confusion_matrix": [
+        [
+          11063,
+          3469,
+          2484,
+          1662,
+          580
+        ],
+        [
+          9758,
+          4426,
+          4288,
+          3429,
+          1245
+        ],
+        [
+          7015,
+          4302,
+          5431,
+          5197,
+          2186
+        ],
+        [
+          3385,
+          2687,
+          4147,
+          5710,
+          2936
+        ],
+        [
+          1313,
+          1078,
+          2239,
+          5158,
+          4812
+        ]
+      ],
+      "fit_sec": 9.7
+    },
+    "SVR": {
+      "accuracy": 0.32287,
+      "within_one_band": 0.81679,
+      "balanced_accuracy": 0.30274199442356314,
+      "always_most_common_band": 0.24131,
+      "macro_auc": 0.6909925022222876,
+      "per_band": [
+        {
+          "band": "1200-1399",
+          "n": 19258,
+          "recall": 0.0787,
+          "precision": 0.5455,
+          "predicted_share": 0.0278,
+          "auc": 0.7566
+        },
+        {
+          "band": "1400-1599",
+          "n": 23146,
+          "recall": 0.4731,
+          "precision": 0.3148,
+          "predicted_share": 0.3478,
+          "auc": 0.6368
+        },
+        {
+          "band": "1600-1799",
+          "n": 24131,
+          "recall": 0.4756,
+          "precision": 0.2879,
+          "predicted_share": 0.3987,
+          "auc": 0.5832
+        },
+        {
+          "band": "1800-1999",
+          "n": 18865,
+          "recall": 0.2917,
+          "precision": 0.3016,
+          "predicted_share": 0.1825,
+          "auc": 0.6637
+        },
+        {
+          "band": "2000+",
+          "n": 14600,
+          "recall": 0.1946,
+          "precision": 0.6569,
+          "predicted_share": 0.0432,
+          "auc": 0.8146
+        }
+      ],
+      "confusion_matrix": [
+        [
+          1516,
+          11488,
+          5505,
+          720,
+          29
+        ],
+        [
+          825,
+          10950,
+          9254,
+          1967,
+          150
+        ],
+        [
+          339,
+          7887,
+          11477,
+          4033,
+          395
+        ],
+        [
+          77,
+          3403,
+          8972,
+          5503,
+          910
+        ],
+        [
+          22,
+          1056,
+          4658,
+          6023,
+          2841
+        ]
+      ]
+    }
+  },
+  "3_bands": {
+    "LDA": {
+      "accuracy": 0.49549,
+      "within_one_band": 0.99605,
+      "balanced_accuracy": 0.41834352128036434,
+      "always_most_common_band": 0.42996,
+      "macro_auc": 0.7135854490860246,
+      "per_band": [
+        {
+          "band": "1200-1599",
+          "n": 42404,
+          "recall": 0.1893,
+          "precision": 0.7681,
+          "predicted_share": 0.1045,
+          "auc": 0.7432
+        },
+        {
+          "band": "1600-1999",
+          "n": 42996,
+          "recall": 0.9143,
+          "precision": 0.4588,
+          "predicted_share": 0.8568,
+          "auc": 0.6066
+        },
+        {
+          "band": "2000+",
+          "n": 14600,
+          "recall": 0.1514,
+          "precision": 0.5718,
+          "predicted_share": 0.0387,
+          "auc": 0.7909
+        }
+      ],
+      "confusion_matrix": [
+        [
+          8026,
+          34108,
+          270
+        ],
+        [
+          2298,
+          39312,
+          1386
+        ],
+        [
+          125,
+          12264,
+          2211
+        ]
+      ],
+      "fit_sec": 8.8
+    },
+    "QDA": {
+      "accuracy": 0.53994,
+      "within_one_band": 0.9611,
+      "balanced_accuracy": 0.4831572679165215,
+      "always_most_common_band": 0.42996,
+      "macro_auc": 0.6995538042633052,
+      "per_band": [
+        {
+          "band": "1200-1599",
+          "n": 42404,
+          "recall": 0.6789,
+          "precision": 0.591,
+          "predicted_share": 0.4871,
+          "auc": 0.7243
+        },
+        {
+          "band": "1600-1999",
+          "n": 42996,
+          "recall": 0.4915,
+          "precision": 0.5106,
+          "predicted_share": 0.4138,
+          "auc": 0.6016
+        },
+        {
+          "band": "2000+",
+          "n": 14600,
+          "recall": 0.2791,
+          "precision": 0.4113,
+          "predicted_share": 0.0991,
+          "auc": 0.7727
+        }
+      ],
+      "confusion_matrix": [
+        [
+          28787,
+          12131,
+          1486
+        ],
+        [
+          17518,
+          21132,
+          4346
+        ],
+        [
+          2404,
+          8121,
+          4075
+        ]
+      ],
+      "fit_sec": 9.6
+    },
+    "SVR": {
+      "accuracy": 0.57605,
+      "within_one_band": 0.98743,
+      "balanced_accuracy": 0.49211158184223125,
+      "always_most_common_band": 0.42996,
+      "macro_auc": 0.7374568915650747,
+      "per_band": [
+        {
+          "band": "1200-1599",
+          "n": 42404,
+          "recall": 0.5844,
+          "precision": 0.6597,
+          "predicted_share": 0.3756,
+          "auc": 0.7623
+        },
+        {
+          "band": "1600-1999",
+          "n": 42996,
+          "recall": 0.6974,
+          "precision": 0.516,
+          "predicted_share": 0.5811,
+          "auc": 0.6354
+        },
+        {
+          "band": "2000+",
+          "n": 14600,
+          "recall": 0.1946,
+          "precision": 0.6569,
+          "predicted_share": 0.0432,
+          "auc": 0.8146
+        }
+      ],
+      "confusion_matrix": [
+        [
+          24779,
+          17446,
+          179
+        ],
+        [
+          11706,
+          29985,
+          1305
+        ],
+        [
+          1078,
+          10681,
+          2841
+        ]
+      ]
+    }
+  }
+}

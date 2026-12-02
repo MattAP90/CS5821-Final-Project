@@ -1,0 +1,139 @@
+{
+  "test_games": 100000,
+  "5_bands": {
+    "accuracy": 0.32287,
+    "within_one_band": 0.81679,
+    "balanced_accuracy": 0.30274199442356314,
+    "always_most_common_band": 0.24131,
+    "macro_auc": 0.6909925022222876,
+    "per_band": [
+      {
+        "band": "1200-1399",
+        "n": 19258,
+        "recall": 0.0787,
+        "precision": 0.5455,
+        "predicted_share": 0.0278,
+        "auc": 0.7566
+      },
+      {
+        "band": "1400-1599",
+        "n": 23146,
+        "recall": 0.4731,
+        "precision": 0.3148,
+        "predicted_share": 0.3478,
+        "auc": 0.6368
+      },
+      {
+        "band": "1600-1799",
+        "n": 24131,
+        "recall": 0.4756,
+        "precision": 0.2879,
+        "predicted_share": 0.3987,
+        "auc": 0.5832
+      },
+      {
+        "band": "1800-1999",
+        "n": 18865,
+        "recall": 0.2917,
+        "precision": 0.3016,
+        "predicted_share": 0.1825,
+        "auc": 0.6637
+      },
+      {
+        "band": "2000+",
+        "n": 14600,
+        "recall": 0.1946,
+        "precision": 0.6569,
+        "predicted_share": 0.0432,
+        "auc": 0.8146
+      }
+    ],
+    "confusion_matrix": [
+      [
+        1516,
+        11488,
+        5505,
+        720,
+        29
+      ],
+      [
+        825,
+        10950,
+        9254,
+        1967,
+        150
+      ],
+      [
+        339,
+        7887,
+        11477,
+        4033,
+        395
+      ],
+      [
+        77,
+        3403,
+        8972,
+        5503,
+        910
+      ],
+      [
+        22,
+        1056,
+        4658,
+        6023,
+        2841
+      ]
+    ]
+  },
+  "3_bands": {
+    "accuracy": 0.57605,
+    "within_one_band": 0.98743,
+    "balanced_accuracy": 0.49211158184223125,
+    "always_most_common_band": 0.42996,
+    "macro_auc": 0.7374568915650747,
+    "per_band": [
+      {
+        "band": "1200-1599",
+        "n": 42404,
+        "recall": 0.5844,
+        "precision": 0.6597,
+        "predicted_share": 0.3756,
+        "auc": 0.7623
+      },
+      {
+        "band": "1600-1999",
+        "n": 42996,
+        "recall": 0.6974,
+        "precision": 0.516,
+        "predicted_share": 0.5811,
+        "auc": 0.6354
+      },
+      {
+        "band": "2000+",
+        "n": 14600,
+        "recall": 0.1946,
+        "precision": 0.6569,
+        "predicted_share": 0.0432,
+        "auc": 0.8146
+      }
+    ],
+    "confusion_matrix": [
+      [
+        24779,
+        17446,
+        179
+      ],
+      [
+        11706,
+        29985,
+        1305
+      ],
+      [
+        1078,
+        10681,
+        2841
+      ]
+    ]
+  }
+}
