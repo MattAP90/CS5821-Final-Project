@@ -3,3 +3,7 @@
 venv/
 __pycache__/
 *.pyc
+
+# large regenerable data
+data/lichess_month_analyzed/
+data/elo_features*.parquet
